@@ -6,7 +6,7 @@
     background-size: cover;
 }
 
-.hero-card {
+.card {
     border: 2px solid black;
     padding: 20px;          
     background-color: rgb(107, 109, 110, 0.8);
