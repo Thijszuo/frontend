@@ -1,0 +1,24 @@
+[class^="col-"] {
+    border: 1px solid #CCC;
+    
+}
+.achtergrond-licht {
+    background-color: #eee;
+    padding: 20px;
+}
+.achtergrond-donker {
+    background-color: #CCC;
+    padding: 20px;
+}
+.achtergrond-wit {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 6%;
+}
+
+.artikel-vak{
+background-color: rgb(255, 253, 253);
+border-radius: 8px;
+padding: 16px;
+}
+
